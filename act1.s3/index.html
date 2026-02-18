@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andare - Zapateria</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <a href="#" class="logo">Andare</a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <button class="theme-toggle" id="theme-btn">🌙 Modo Oscuro</button>
+            <div class="cart-icon" onclick="alert('Aquí se abriría el detalle del carrito.')">
+                🛒 <span class="cart-count" id="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="inicio">
+        <h1>Cada paso con estilo.</h1>
+        <p>Pensada para quienes buscan verse bien y sentirse aún mejor en cada paso.</p>
+        <a href="#menu" class="btn-cta">Ordenar Ahora</a>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section class="menu-section" id="menu">
+        <h2 class="section-title">Nuestra seleccion</h2>
+        <div class="products-grid">
+            <!-- Producto 1 -->
+            <div class="product-card">
+                <img src="https://ss550.liverpool.com.mx/xl/1146905192.jpg" alt="Hamburguesa" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-title">Tacones</h3>
+                    <p class="product-desc">Ideales para ocasiones formales o eventos especiales. Aportan elegancia y estilizan cualquier outfit.</p>
+                    <div class="product-footer">
+                        <span class="price">$1200.00</span>
+                        <button class="btn-add" onclick="addToCart()">Añadir</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Producto 2 -->
+            <div class="product-card">
+                <img src="https://www.avocadozapatos.com/cdn/shop/products/c195008tan2balerinadepielconmonodelgadohechoamano.jpg?v=1665084350" alt="Pizza" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-title">Flats</h3>
+                    <p class="product-desc">Cómodos y prácticos para el día a día. Perfectos para un estilo casual sin perder feminidad.</p>
+                    <div class="product-footer">
+                        <span class="price">$1500.00</span>
+                        <button class="btn-add" onclick="addToCart()">Añadir</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Producto 3 -->
+            <div class="product-card">
+                <img src="https://i5.walmartimages.com/asr/a0a93998-49f2-45ac-a2a3-104b564ee1a8.bb7e5448d3f46b66e9834342a933b7b4.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF" alt="Pasta" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-title">Sneakers</h3>
+                    <p class="product-desc">Modernos y versátiles, combinan comodidad y tendencia para looks urbanos y relajados.</p>
+                    <div class="product-footer">
+                        <span class="price">$1400.99</span>
+                        <button class="btn-add" onclick="addToCart()">Añadir</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contacto">
+        <div class="footer-info">
+            <h3>Andare</h3>
+            <p>📍 Calle del Paseo 123, Ciudad Tenni</p>
+            <p>📞 +1 234 567 890</p>
+            <p>✉️ hola@andare.com</p>
+            <p style="margin-top: 1rem; font-size: 0.8rem;">© 2023 Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Notificación Flotante -->
+    <div class="notification" id="notification">¡Producto añadido al carrito! 🛒</div>
+
+    <script src="main.js">
+    </script>
+</body>
+</html>
